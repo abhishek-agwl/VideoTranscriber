@@ -1,0 +1,18 @@
+# Python environments and bytecode
+.venv/
+.venv-build/
+__pycache__/
+*.py[cod]
+
+# Local build outputs and packaged releases
+build/
+dist/
+*.dmg
+
+# Large, redistributable model asset (use scripts/download-model.sh instead)
+resources/models/*.bin
+
+# macOS and local app data
+.DS_Store
+VideoTranscriber/
+*.tmp
